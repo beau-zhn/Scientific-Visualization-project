@@ -27,17 +27,23 @@ clusters cannot be used to show that the clusters are meaningful.
 | 02 | `notebooks/02_pca.ipynb` | PCA with parallel analysis, loadings, correlation circle, PC1–PC2 map coloured by HDI |
 | 03 | `notebooks/03_clustering.ipynb` | k-means (k = 5) on 4 PCs: elbow, silhouette, bootstrap stability, mean-shift comparison, cluster profiles, world map |
 | 04 | `notebooks/04_validation.ipynb` | external validation on wellbeing: Kruskal–Wallis + BH, ε², pairwise Mann–Whitney + Holm with Cliff's δ, energy-adjusted residuals |
-| 05 | *coming next* | explaining clusters: random forest, Lasso logistic regression, decision tree |
+| 05 | `notebooks/05_explaining_clusters.ipynb` | surrogate models with cross-validation vs baseline; random-forest permutation importance; 6-leaf decision tree; multinomial Lasso odds ratios (forest plot); univariate vs multivariate evidence |
 
 **Clusters found (energy data only):** Oil (23), Hydro (39), Wind, solar & bio (28),
 Gas (34), Coal & nuclear (36) — see `figures/15_cluster_map.png`.
 
-**Main findings so far**
+**Main findings**
 1. The five clusters differ strongly in all five wellbeing measures (ε² 0.33–0.50, all q < 1e-9),
    although wellbeing was never used to build them.
 2. At the **same energy use per person**, the *Wind, solar & bio* cluster lives better than expected
    and the *Gas* cluster worse (`figures/19_mix_beyond_amount.png`). This is an association, not a
    causal effect: wealth, geography and resource dependence run through both groups.
+3. The clusters are defined by the electricity **mix**, not by the amount of energy: six simple
+   share rules recover them with balanced accuracy 0.82 on unseen countries
+   (`figures/22_decision_tree_rules.png`).
+4. With all wellbeing measures in one model, the *Oil* cluster stands out by low HDI and the
+   *Gas* cluster by high child mortality, compared with the best-off cluster
+   (`figures/23_lasso_odds_ratios.png`).
 
 All figures are saved to `figures/` as PNG and SVG.
 

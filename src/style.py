@@ -29,6 +29,19 @@ SEQ_BLUE = ["#cce3fd", "#9dc8f7", "#6aabf1", "#338ced", "#2370cd", "#1757ac", "#
 CATEGORICAL = ["#257de0", "#f47230", "#00b894", "#f2a600",
                "#ee7fac", "#008a17", "#6a4ce2", "#ec4647"]
 
+# Cluster colours: five hues chosen with the palette validator so that all
+# pairs stay distinguishable (also with colour-vision deficiency) on scatter
+# plots and maps. Every cluster also gets its own marker and a direct label.
+CLUSTER_COLORS = {
+    "Oil": "#e24d8b",
+    "Hydro": "#1757ac",
+    "Gas": "#9887ef",
+    "Wind, solar & bio": "#008a17",
+    "Coal & nuclear": "#f2a600",
+}
+CLUSTER_MARKERS = {"Oil": "o", "Hydro": "s", "Gas": "^",
+                   "Wind, solar & bio": "D", "Coal & nuclear": "v"}
+
 # Diverging blue <-> red with a grey midpoint (only where zero is meaningful)
 DIVERGING = LinearSegmentedColormap.from_list(
     "blue_grey_red", ["#0e3d7e", "#338ced", "#efefef", "#ec4647", "#8f1d1e"])

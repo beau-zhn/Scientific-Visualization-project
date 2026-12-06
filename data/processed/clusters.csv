@@ -1,0 +1,161 @@
+iso_code,country,cluster
+AFG,Afghanistan,Hydro
+ALB,Albania,Hydro
+DZA,Algeria,Gas
+AGO,Angola,Hydro
+ARG,Argentina,Gas
+ARM,Armenia,Gas
+AUS,Australia,Coal & nuclear
+AUT,Austria,"Wind, solar & bio"
+AZE,Azerbaijan,Gas
+BHR,Bahrain,Gas
+BGD,Bangladesh,Gas
+BLR,Belarus,Gas
+BEL,Belgium,"Wind, solar & bio"
+BEN,Benin,Oil
+BOL,Bolivia,Gas
+BIH,Bosnia and Herzegovina,Coal & nuclear
+BWA,Botswana,Coal & nuclear
+BRA,Brazil,"Wind, solar & bio"
+BGR,Bulgaria,Coal & nuclear
+BFA,Burkina Faso,Oil
+BDI,Burundi,Hydro
+KHM,Cambodia,Hydro
+CMR,Cameroon,Hydro
+CAN,Canada,Coal & nuclear
+CAF,Central African Republic,Hydro
+TCD,Chad,Oil
+CHL,Chile,Coal & nuclear
+CHN,China,Coal & nuclear
+COL,Colombia,Hydro
+COG,Congo,Gas
+CRI,Costa Rica,"Wind, solar & bio"
+CIV,Cote d'Ivoire,Gas
+HRV,Croatia,"Wind, solar & bio"
+CUB,Cuba,Oil
+CYP,Cyprus,Oil
+CZE,Czechia,Coal & nuclear
+COD,Democratic Republic of Congo,Hydro
+DNK,Denmark,"Wind, solar & bio"
+DJI,Djibouti,Oil
+DOM,Dominican Republic,Coal & nuclear
+TLS,East Timor,Oil
+ECU,Ecuador,Hydro
+EGY,Egypt,Gas
+SLV,El Salvador,"Wind, solar & bio"
+GNQ,Equatorial Guinea,Gas
+ERI,Eritrea,Oil
+EST,Estonia,"Wind, solar & bio"
+SWZ,Eswatini,"Wind, solar & bio"
+ETH,Ethiopia,Hydro
+FIN,Finland,"Wind, solar & bio"
+FRA,France,Coal & nuclear
+GAB,Gabon,Hydro
+GMB,Gambia,Oil
+GEO,Georgia,Hydro
+DEU,Germany,"Wind, solar & bio"
+GHA,Ghana,Hydro
+GRC,Greece,"Wind, solar & bio"
+GTM,Guatemala,"Wind, solar & bio"
+GIN,Guinea,Hydro
+GNB,Guinea-Bissau,Oil
+HTI,Haiti,Oil
+HND,Honduras,"Wind, solar & bio"
+HKG,Hong Kong,Coal & nuclear
+HUN,Hungary,Coal & nuclear
+IND,India,Coal & nuclear
+IDN,Indonesia,Coal & nuclear
+IRN,Iran,Gas
+IRQ,Iraq,Gas
+IRL,Ireland,"Wind, solar & bio"
+ISR,Israel,Gas
+ITA,Italy,"Wind, solar & bio"
+JAM,Jamaica,Gas
+JPN,Japan,Coal & nuclear
+JOR,Jordan,Gas
+KAZ,Kazakhstan,Coal & nuclear
+KEN,Kenya,"Wind, solar & bio"
+KWT,Kuwait,Gas
+KGZ,Kyrgyzstan,Hydro
+LAO,Laos,Hydro
+LVA,Latvia,"Wind, solar & bio"
+LBN,Lebanon,Oil
+LSO,Lesotho,Hydro
+LBR,Liberia,Oil
+LBY,Libya,Gas
+LTU,Lithuania,"Wind, solar & bio"
+MDG,Madagascar,Oil
+MWI,Malawi,Hydro
+MYS,Malaysia,Coal & nuclear
+MLI,Mali,Oil
+MRT,Mauritania,Oil
+MUS,Mauritius,Coal & nuclear
+MEX,Mexico,Gas
+MDA,Moldova,Gas
+MNG,Mongolia,Coal & nuclear
+MAR,Morocco,Coal & nuclear
+MOZ,Mozambique,Hydro
+MMR,Myanmar,Hydro
+NAM,Namibia,"Wind, solar & bio"
+NPL,Nepal,Hydro
+NLD,Netherlands,"Wind, solar & bio"
+NZL,New Zealand,"Wind, solar & bio"
+NIC,Nicaragua,"Wind, solar & bio"
+NER,Niger,Oil
+NGA,Nigeria,Gas
+PRK,North Korea,Hydro
+MKD,North Macedonia,Coal & nuclear
+NOR,Norway,Hydro
+OMN,Oman,Gas
+PAK,Pakistan,Hydro
+PSE,Palestine,Oil
+PAN,Panama,Hydro
+PNG,Papua New Guinea,Oil
+PRY,Paraguay,Hydro
+PER,Peru,Hydro
+PHL,Philippines,Coal & nuclear
+POL,Poland,Coal & nuclear
+PRT,Portugal,"Wind, solar & bio"
+PRI,Puerto Rico,Gas
+QAT,Qatar,Gas
+ROU,Romania,Coal & nuclear
+RUS,Russia,Coal & nuclear
+RWA,Rwanda,Hydro
+SAU,Saudi Arabia,Gas
+SEN,Senegal,Oil
+SRB,Serbia,Coal & nuclear
+SLE,Sierra Leone,Hydro
+SGP,Singapore,Gas
+SVK,Slovakia,Coal & nuclear
+SVN,Slovenia,Coal & nuclear
+SOM,Somalia,Oil
+ZAF,South Africa,Coal & nuclear
+KOR,South Korea,Coal & nuclear
+SSD,South Sudan,Oil
+ESP,Spain,"Wind, solar & bio"
+LKA,Sri Lanka,Hydro
+SDN,Sudan,Hydro
+SWE,Sweden,"Wind, solar & bio"
+CHE,Switzerland,Coal & nuclear
+SYR,Syria,Gas
+TWN,Taiwan,Coal & nuclear
+TJK,Tajikistan,Hydro
+TZA,Tanzania,Hydro
+THA,Thailand,Gas
+TGO,Togo,Hydro
+TTO,Trinidad and Tobago,Gas
+TUN,Tunisia,Gas
+TUR,Turkey,Coal & nuclear
+TKM,Turkmenistan,Gas
+UGA,Uganda,Hydro
+UKR,Ukraine,Coal & nuclear
+ARE,United Arab Emirates,Gas
+GBR,United Kingdom,"Wind, solar & bio"
+USA,United States,Coal & nuclear
+URY,Uruguay,"Wind, solar & bio"
+UZB,Uzbekistan,Gas
+VEN,Venezuela,Hydro
+VNM,Vietnam,Coal & nuclear
+YEM,Yemen,Oil
+ZMB,Zambia,Hydro
+ZWE,Zimbabwe,Hydro

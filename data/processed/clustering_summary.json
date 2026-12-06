@@ -1,0 +1,32 @@
+{
+  "method": "k-means on standardised energy features reduced to PCA components",
+  "n_components": 4,
+  "k": 5,
+  "n_init": 200,
+  "seed": 0,
+  "clusters_low_to_high_energy": [
+    "Oil",
+    "Hydro",
+    "Wind, solar & bio",
+    "Gas",
+    "Coal & nuclear"
+  ],
+  "sizes": {
+    "Oil": 23,
+    "Hydro": 39,
+    "Wind, solar & bio": 28,
+    "Gas": 34,
+    "Coal & nuclear": 36
+  },
+  "silhouette": 0.377,
+  "bootstrap_ARI": 0.859,
+  "bootstrap_jaccard": {
+    "Oil": 0.965,
+    "Hydro": 0.933,
+    "Wind, solar & bio": 0.945,
+    "Gas": 0.928,
+    "Coal & nuclear": 0.931
+  },
+  "meanshift_bandwidth": 1.699,
+  "meanshift_ARI_vs_kmeans": 0.769
+}

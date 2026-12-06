@@ -25,9 +25,12 @@ clusters cannot be used to show that the clusters are meaningful.
 |---|---|---|
 | 01 | `notebooks/01_data_preparation.ipynb` | removes regional aggregates and countries < 1 M people, averages 2018–2022, builds both blocks |
 | 02 | `notebooks/02_pca.ipynb` | PCA with parallel analysis, loadings, correlation circle, PC1–PC2 map coloured by HDI |
-| 03 | *coming next* | k-means and mean-shift, choice of k, stability |
+| 03 | `notebooks/03_clustering.ipynb` | k-means (k = 5) on 4 PCs: elbow, silhouette, bootstrap stability, mean-shift comparison, cluster profiles, world map |
 | 04 | *coming next* | cluster validation on wellbeing: Kruskal–Wallis, BH correction, effect sizes |
 | 05 | *coming next* | explaining clusters: random forest, Lasso logistic regression, decision tree |
+
+**Clusters found (energy data only):** Oil (23), Hydro (39), Wind, solar & bio (28),
+Gas (34), Coal & nuclear (36) — see `figures/15_cluster_map.png`.
 
 All figures are saved to `figures/` as PNG and SVG.
 
@@ -41,6 +44,7 @@ Snapshots of the raw files are in `data/raw/` so results are reproducible.
   (HDI from UNDP, internet users from ITU) and
   [Fasttrack](https://github.com/open-numbers/ddf--gapminder--fasttrack)
   (life expectancy, child mortality, GDP per person PPP).
+- **Natural Earth** 1:110m country shapes, [nvkelso/natural-earth-vector](https://github.com/nvkelso/natural-earth-vector), for the map.
 
 ## Run it
 

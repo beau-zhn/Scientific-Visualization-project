@@ -1,0 +1,15 @@
+{
+  "explained_variance_ratio": [
+    0.3151,
+    0.1739,
+    0.155,
+    0.126,
+    0.104,
+    0.0667,
+    0.0555,
+    0.0038,
+    0.0
+  ],
+  "n_components_parallel_analysis": 4,
+  "n_components_kaiser": 4
+}

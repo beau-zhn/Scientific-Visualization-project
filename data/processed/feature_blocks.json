@@ -1,0 +1,25 @@
+{
+  "energy_features": [
+    "log_energy_pc",
+    "log_elec_pc",
+    "coal_share",
+    "gas_share",
+    "oil_share",
+    "nuclear_share",
+    "hydro_share",
+    "wind_solar_share",
+    "other_renew_share"
+  ],
+  "welfare_features": [
+    "gdp_pc",
+    "hdi",
+    "life_exp",
+    "child_mort",
+    "internet"
+  ],
+  "years": [
+    2018,
+    2022
+  ],
+  "min_population": 1000000
+}

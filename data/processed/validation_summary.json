@@ -1,0 +1,118 @@
+{
+  "global_tests": [
+    {
+      "key": "gdp_pc",
+      "n": 159,
+      "H": 78.938048,
+      "p": 0.0,
+      "epsilon2": 0.499608,
+      "q_BH": 0.0
+    },
+    {
+      "key": "hdi",
+      "n": 157,
+      "H": 74.123561,
+      "p": 0.0,
+      "epsilon2": 0.475151,
+      "q_BH": 0.0
+    },
+    {
+      "key": "life_exp",
+      "n": 158,
+      "H": 51.837375,
+      "p": 0.0,
+      "epsilon2": 0.330174,
+      "q_BH": 0.0
+    },
+    {
+      "key": "child_mort",
+      "n": 159,
+      "H": 66.461392,
+      "p": 0.0,
+      "epsilon2": 0.420642,
+      "q_BH": 0.0
+    },
+    {
+      "key": "internet",
+      "n": 155,
+      "H": 66.41614,
+      "p": 0.0,
+      "epsilon2": 0.431274,
+      "q_BH": 0.0
+    }
+  ],
+  "energy_adjusted_tests": [
+    {
+      "key": "gdp_pc",
+      "H": 30.189207,
+      "p": 4e-06,
+      "epsilon2": 0.191071,
+      "q_BH": 7e-06
+    },
+    {
+      "key": "hdi",
+      "H": 33.466635,
+      "p": 1e-06,
+      "epsilon2": 0.21453,
+      "q_BH": 2e-06
+    },
+    {
+      "key": "life_exp",
+      "H": 20.677666,
+      "p": 0.000367,
+      "epsilon2": 0.131705,
+      "q_BH": 0.000459
+    },
+    {
+      "key": "child_mort",
+      "H": 33.582725,
+      "p": 1e-06,
+      "epsilon2": 0.212549,
+      "q_BH": 2e-06
+    },
+    {
+      "key": "internet",
+      "H": 6.926966,
+      "p": 0.139798,
+      "epsilon2": 0.04498,
+      "q_BH": 0.139798
+    }
+  ],
+  "median_residual_SD": {
+    "gdp_pc": {
+      "Oil": -0.194,
+      "Hydro": 0.106,
+      "Wind, solar & bio": 0.8,
+      "Gas": -0.308,
+      "Coal & nuclear": 0.279
+    },
+    "hdi": {
+      "Oil": -0.394,
+      "Hydro": 0.099,
+      "Wind, solar & bio": 0.986,
+      "Gas": -0.649,
+      "Coal & nuclear": 0.222
+    },
+    "life_exp": {
+      "Oil": -0.143,
+      "Hydro": 0.266,
+      "Wind, solar & bio": 0.682,
+      "Gas": -0.444,
+      "Coal & nuclear": 0.043
+    },
+    "child_mort": {
+      "Oil": -0.033,
+      "Hydro": -0.101,
+      "Wind, solar & bio": 0.978,
+      "Gas": -0.445,
+      "Coal & nuclear": 0.237
+    },
+    "internet": {
+      "Oil": 0.078,
+      "Hydro": -0.012,
+      "Wind, solar & bio": 0.225,
+      "Gas": -0.165,
+      "Coal & nuclear": 0.162
+    }
+  }
+}

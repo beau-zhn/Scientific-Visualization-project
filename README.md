@@ -26,11 +26,18 @@ clusters cannot be used to show that the clusters are meaningful.
 | 01 | `notebooks/01_data_preparation.ipynb` | removes regional aggregates and countries < 1 M people, averages 2018–2022, builds both blocks |
 | 02 | `notebooks/02_pca.ipynb` | PCA with parallel analysis, loadings, correlation circle, PC1–PC2 map coloured by HDI |
 | 03 | `notebooks/03_clustering.ipynb` | k-means (k = 5) on 4 PCs: elbow, silhouette, bootstrap stability, mean-shift comparison, cluster profiles, world map |
-| 04 | *coming next* | cluster validation on wellbeing: Kruskal–Wallis, BH correction, effect sizes |
+| 04 | `notebooks/04_validation.ipynb` | external validation on wellbeing: Kruskal–Wallis + BH, ε², pairwise Mann–Whitney + Holm with Cliff's δ, energy-adjusted residuals |
 | 05 | *coming next* | explaining clusters: random forest, Lasso logistic regression, decision tree |
 
 **Clusters found (energy data only):** Oil (23), Hydro (39), Wind, solar & bio (28),
 Gas (34), Coal & nuclear (36) — see `figures/15_cluster_map.png`.
+
+**Main findings so far**
+1. The five clusters differ strongly in all five wellbeing measures (ε² 0.33–0.50, all q < 1e-9),
+   although wellbeing was never used to build them.
+2. At the **same energy use per person**, the *Wind, solar & bio* cluster lives better than expected
+   and the *Gas* cluster worse (`figures/19_mix_beyond_amount.png`). This is an association, not a
+   causal effect: wealth, geography and resource dependence run through both groups.
 
 All figures are saved to `figures/` as PNG and SVG.
 

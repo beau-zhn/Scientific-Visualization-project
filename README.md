@@ -2,6 +2,8 @@
 
 Scientific and Data Visualization project · Università degli Studi di Milano
 
+📊 **Presentation:** [slides on Google Slides](https://docs.google.com/presentation/d/1EuawcC5LSQAtMU4F2KDtqj_56hdsPpvk/edit?usp=sharing)
+
 **Question.** Do countries that use energy in a similar way also live similarly well?
 
 We group countries by their **energy profile only** (how much energy and electricity

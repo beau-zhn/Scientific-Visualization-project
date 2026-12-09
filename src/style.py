@@ -100,6 +100,28 @@ def apply():
     })
 
 
+# Figures for slides are drawn at the exact size of their box on a 13.33-inch
+# (16:9) slide, so point sizes are true: 12 pt on the slide ≈ 24 px when the
+# slide is shown at 1920 × 1080.
+SLIDE_W = 11.28          # inches: width of the picture box on the slide
+SLIDE_RC = {
+    "font.size": 12,
+    "axes.titlesize": 13,
+    "axes.labelsize": 12,
+    "xtick.labelsize": 12,
+    "ytick.labelsize": 12,
+    "legend.fontsize": 12,
+    "axes.linewidth": 0.9,
+}
+
+
+def save_slide(fig, name):
+    """Save a presentation version of a figure into figures/slides/."""
+    out = FIG_DIR / "slides"
+    out.mkdir(parents=True, exist_ok=True)
+    fig.savefig(out / f"{name}.png", dpi=200)
+
+
 def save(fig, name):
     """Save a figure as PNG (for slides) and SVG (vector) into figures/."""
     FIG_DIR.mkdir(exist_ok=True)
